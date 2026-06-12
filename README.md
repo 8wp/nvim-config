@@ -1,3 +1,3 @@
 # nvim-config
 
-add: init.lua, plugins, image example
+# add: init.lua, plugins, image example
